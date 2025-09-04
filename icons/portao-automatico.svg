@@ -1,0 +1,89 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="portaoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="metalGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9ca3af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6b7280;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="motorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="45" fill="url(#portaoGradient)" opacity="0.1"/>
+  
+  <!-- Gate Posts -->
+  <rect x="10" y="20" width="8" height="60" rx="2" ry="2" fill="url(#metalGradient)" stroke="#374151" stroke-width="1"/>
+  <rect x="82" y="20" width="8" height="60" rx="2" ry="2" fill="url(#metalGradient)" stroke="#374151" stroke-width="1"/>
+  
+  <!-- Gate Panels (Sliding) -->
+  <rect x="20" y="25" width="25" height="50" rx="2" ry="2" fill="url(#metalGradient)" stroke="#374151" stroke-width="1" opacity="0.9"/>
+  <rect x="55" y="25" width="25" height="50" rx="2" ry="2" fill="url(#metalGradient)" stroke="#374151" stroke-width="1" opacity="0.9"/>
+  
+  <!-- Gate Panel Details -->
+  <g stroke="#4b5563" stroke-width="0.8" fill="none">
+    <!-- Left Panel -->
+    <line x1="22" y1="30" x2="43" y2="30"/>
+    <line x1="22" y1="40" x2="43" y2="40"/>
+    <line x1="22" y1="50" x2="43" y2="50"/>
+    <line x1="22" y1="60" x2="43" y2="60"/>
+    <line x1="22" y1="70" x2="43" y2="70"/>
+    
+    <!-- Right Panel -->
+    <line x1="57" y1="30" x2="78" y2="30"/>
+    <line x1="57" y1="40" x2="78" y2="40"/>
+    <line x1="57" y1="50" x2="78" y2="50"/>
+    <line x1="57" y1="60" x2="78" y2="60"/>
+    <line x1="57" y1="70" x2="78" y2="70"/>
+  </g>
+  
+  <!-- Motor Unit -->
+  <rect x="35" y="15" width="30" height="12" rx="3" ry="3" fill="url(#metalGradient)" stroke="#374151" stroke-width="1"/>
+  <rect x="38" y="18" width="24" height="6" rx="1" ry="1" fill="#1f2937"/>
+  
+  <!-- Motor Glow Effect -->
+  <ellipse cx="50" cy="21" rx="12" ry="4" fill="url(#motorGlow)" opacity="0.3"/>
+  
+  <!-- Control Box -->
+  <rect x="85" y="35" width="12" height="15" rx="2" ry="2" fill="url(#portaoGradient)" stroke="#1e40af" stroke-width="1"/>
+  <rect x="87" y="37" width="8" height="3" rx="1" ry="1" fill="#10b981"/>
+  <circle cx="91" cy="42" r="1.5" fill="#ef4444"/>
+  <circle cx="91" cy="46" r="1.5" fill="#10b981"/>
+  
+  <!-- Remote Control -->
+  <g transform="translate(5, 35)">
+    <rect x="0" y="0" width="8" height="15" rx="2" ry="2" fill="#1f2937" stroke="#374151" stroke-width="0.8"/>
+    <rect x="1" y="2" width="6" height="3" rx="1" ry="1" fill="#4b5563"/>
+    <circle cx="4" cy="8" r="1.5" fill="#10b981"/>
+    <circle cx="4" cy="12" r="1.5" fill="#ef4444"/>
+  </g>
+  
+  <!-- Movement Arrows -->
+  <g fill="#10b981" opacity="0.7">
+    <path d="M 25 15 L 30 10 L 35 15 L 32 15 L 32 20 L 28 20 L 28 15 Z"/>
+    <path d="M 65 15 L 70 10 L 75 15 L 72 15 L 72 20 L 68 20 L 68 15 Z"/>
+  </g>
+  
+  <!-- Track/Rail -->
+  <rect x="18" y="78" width="64" height="3" rx="1.5" ry="1.5" fill="#6b7280" stroke="#4b5563" stroke-width="0.5"/>
+  
+  <!-- Sensor Beams -->
+  <g stroke="#ef4444" stroke-width="2" fill="none" opacity="0.6" stroke-dasharray="3,3">
+    <line x1="18" y1="65" x2="82" y2="65"/>
+  </g>
+  
+  <!-- Safety Sensors -->
+  <rect x="16" y="63" width="4" height="4" rx="1" ry="1" fill="#ef4444"/>
+  <rect x="80" y="63" width="4" height="4" rx="1" ry="1" fill="#ef4444"/>
+  
+  <!-- Signal Waves (Remote) -->
+  <g stroke="#10b981" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M 15 42 Q 20 38 25 42"/>
+    <path d="M 13 45 Q 20 40 27 45"/>
+  </g>
+</svg>
